@@ -35,11 +35,13 @@ I'm a full-stack developer from Egypt with **5 years of development experience**
 
 ## 📊 GitHub activity
 
-<p>
-  <img width="49%" alt="GitHub activity statistics" src="https://github-readme-stats.shion.dev/api?username=zeyadAhmed01&amp;theme=github_dark&amp;bg_color=0D1729&amp;title_color=9ACBFF&amp;text_color=E6EDF3&amp;icon_color=9ACBFF&amp;border_color=344D70&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true" />
-  <img width="49%" alt="Most-used languages in public repositories" src="https://github-readme-stats.shion.dev/api/top-langs/?username=zeyadAhmed01&amp;theme=github_dark&amp;bg_color=0D1729&amp;title_color=9ACBFF&amp;text_color=E6EDF3&amp;border_color=344D70&amp;layout=compact" />
+<p align="center">
+  <img height="170" alt="GitHub activity statistics" src="https://github-readme-stats.shion.dev/api?username=zeyadAhmed01&amp;theme=github_dark&amp;bg_color=0D1729&amp;title_color=9ACBFF&amp;text_color=E6EDF3&amp;icon_color=9ACBFF&amp;border_color=344D70&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true" />
+  <img height="170" alt="Most-used languages in public repositories" src="https://github-readme-stats.shion.dev/api/top-langs/?username=zeyadAhmed01&amp;theme=github_dark&amp;bg_color=0D1729&amp;title_color=9ACBFF&amp;text_color=E6EDF3&amp;border_color=344D70&amp;layout=compact" />
 </p>
 
-![GitHub contribution streak](https://streak-stats.demolab.com/?user=zeyadAhmed01&theme=dark&background=0D1729&border=344D70&ring=9ACBFF&fire=9ACBFF&currStreakLabel=9ACBFF&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=C9D6ED&dates=A7B9D4)
+<p align="center">
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=zeyadAhmed01&amp;theme=dark&amp;background=0D1729&amp;border=344D70&amp;ring=9ACBFF&amp;fire=9ACBFF&amp;currStreakLabel=9ACBFF&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;sideLabels=C9D6ED&amp;dates=A7B9D4" />
+</p>
 
 <!-- Originally created with GPRM (https://gprm.itsvg.in), customized for Zeyad Ahmed. -->
