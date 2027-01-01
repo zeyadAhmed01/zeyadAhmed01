@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286" role="img" aria-labelledby="title desc">
+  <title id="title">Zeyad Ahmed — Full-stack developer</title>
+  <desc id="desc">Dark navy developer portfolio banner with an abstract layered code mark and the words Building reliable software.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0c1424"/>
+      <stop offset="1" stop-color="#101d34"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#82d9ff"/>
+      <stop offset="1" stop-color="#a6a0ff"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#5768d5" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#5768d5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 H0 V36" fill="none" stroke="#8195c6" stroke-opacity=".095"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="286" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="286" fill="url(#bg)"/>
+    <rect width="1200" height="286" fill="url(#grid)"/>
+    <ellipse cx="989" cy="130" rx="300" ry="240" fill="url(#halo)"/>
+    <path d="M 0 0 H 1200" stroke="url(#accent)" stroke-width="5"/>
+    <g fill="none" stroke="#7299e6" stroke-opacity=".43" stroke-width="1.5">
+      <path d="M785 0 V58 H858"/>
+      <path d="M1200 61 H1144 V94"/>
+      <path d="M742 286 V247 H843"/>
+      <path d="M1034 236 V265 H1200"/>
+      <circle cx="858" cy="58" r="4" fill="#81d6fa"/>
+      <circle cx="843" cy="247" r="4" fill="#81d6fa"/>
+    </g>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif">
+      <text x="56" y="53" fill="#8ecdf4" font-size="16" font-weight="600" letter-spacing="4">DEVELOPER PORTFOLIO</text>
+      <text x="52" y="124" fill="#f2f6ff" font-size="67" font-weight="700" letter-spacing="-2">Zeyad Ahmed</text>
+      <text x="57" y="166" fill="#c9d6ed" font-size="25" font-weight="500">Building reliable software.</text>
+      <rect x="57" y="199" width="63" height="3" rx="1.5" fill="url(#accent)"/>
+      <text x="57" y="242" fill="#8ca5c9" font-size="18" font-weight="500" letter-spacing="1">PHP / LARAVEL   ·   SAAS   ·   OPEN SOURCE</text>
+    </g>
+    <g transform="translate(866 60)">
+      <rect x="21" y="22" width="205" height="151" rx="14" fill="#090f1b" stroke="#425478" stroke-width="1"/>
+      <rect x="0" y="0" width="205" height="151" rx="14" fill="#172541" stroke="#7697d9" stroke-width="1.5"/>
+      <path d="M0 34H205" stroke="#789bd4" stroke-opacity=".28"/>
+      <circle cx="18" cy="17" r="4" fill="#ea8797"/>
+      <circle cx="33" cy="17" r="4" fill="#e8b875"/>
+      <circle cx="48" cy="17" r="4" fill="#80d4b8"/>
+      <path d="M75 67L50 91l25 24M130 67l25 24-25 24M115 61l-25 60" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <rect x=".75" y=".75" width="1198.5" height="284.5" rx="11.25" fill="none" stroke="#465b82" stroke-opacity=".8" stroke-width="1.5"/>
+  </g>
+</svg>
