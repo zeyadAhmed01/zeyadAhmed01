@@ -2,7 +2,7 @@
 
 I'm a full-stack developer from Egypt with **5 years of development experience**, specializing in PHP and Laravel.
 
-- 💼 Previously worked at **IT Genesis**.
+- 💼 Previously worked at [**IT Genesis**](https://it-genesis.com/).
 - 🚀 Currently building [**iClass**](https://iclass.morrowbeam.com), an EdTech SaaS for teachers to manage students, attendance, scheduling and billing.
 - 🛠️ Interested in reliable architecture, application security, automated testing and AI-assisted development.
 
@@ -13,10 +13,3 @@ I'm a full-stack developer from Egypt with **5 years of development experience**
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
 ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-
-## 🚀 Selected projects
-
-- [**iClass**](https://iclass.morrowbeam.com): Building a classroom and student management SaaS for teachers.
-- [**Senior Engineering**](https://github.com/zeyadAhmed01/senior-engineering): Open-source Codex skills for structured implementation, code review and verification. [v1.0.0 release](https://github.com/zeyadAhmed01/senior-engineering/releases/tag/v1.0.0)
-- [**ClipBridge**](https://github.com/zeyadAhmed01/ClipBridge): Local Wi-Fi clipboard, screenshot and file sharing between Windows and Android.
-- [**Thakkir**](https://github.com/zeyadAhmed01/thakkir-kmp): Offline-first Android daily worship application.
